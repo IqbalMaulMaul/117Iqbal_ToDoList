@@ -1,8 +1,4 @@
-package com.informatika.todolistnayla;
-
-import androidx.appcompat.app.AppCompatActivity;
-
-import android.os.Bundle;
+package com.informatika.todolistiqbal;
 
 public class Task {
     private String name;
